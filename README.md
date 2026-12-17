@@ -1,10 +1,33 @@
-# Forest
+# Forest | Understanding AI's environmental footprint
 
-> Forest is a browser companion that quietly helps you understand the hidden side of AI.
+A quiet browser companion that presents research-informed, plain-language context about an AI interaction. Forest explores how environmental estimates can be communicated without scoring, judging or interrupting the user.
 
-A browser extension that lives in the corner of the page on AI chat sites. When a response arrives, the companion reveals a single line of plain language about one aspect of what just happened — the environmental cost, in v1. It does not score you. It does not judge you. It does not try to change how you use AI. It simply makes the invisible visible, the way a window makes weather visible.
+[Project demo](https://forest-six-liart.vercel.app) · [Extension source](extension/) · [Research methodology](docs/RESEARCH-METHODOLOGY.md)
 
-The brand is the philosophy. The product is the extension. The first dimension Forest explains is environmental impact; future dimensions may include cost, latency, context, capability, and privacy. The companion reveals each dimension through the same forest, in the same way, with the same humility.
+## Project highlights
+
+- **Browser engineering:** Manifest V3, TypeScript, native Web Components and Shadow DOM; no frontend framework at runtime.
+- **Research system:** Versioned datasets and uncertainty-aware estimation, decoupled from the extension release cycle.
+- **Product design:** A single restrained companion, with motion and confidence signaling grounded in an explicit design language.
+- **Verification:** Unit-test and build scripts are defined in the extension workspace.
+
+> **Scope:** Environmental figures are estimates, not direct measurements of a provider's energy consumption. Confidence, data limitations and research assumptions should remain visible. The first dimension is environmental impact; other dimensions are roadmap ideas.
+
+---
+
+## Build the extension
+
+Node.js 18+ and Chrome 114+ are documented development requirements.
+
+```bash
+cd extension
+npm install
+npm run typecheck
+npm test
+npm run build
+```
+
+Load the generated `extension/dist/` directory as an unpacked extension using Chrome's extension settings. See [extension instructions](extension/README.md).
 
 ## Repository
 
